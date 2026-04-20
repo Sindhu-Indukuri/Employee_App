@@ -1,0 +1,20 @@
+﻿@model Employee
+
+<h2>Edit Employee</h2>
+
+<form method="post" onsubmit="return confirmUpdate()">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    Id: <input type="text" value="@Model.Id" readonly /><br />
+    Name: <input type="text" name="Name" value="@Model.Name" /><br />
+    Department: <input type="text" name="Department" value="@Model.Department" /><br />
+    Salary: <input type="text" name="Salary" value="@Model.Salary" /><br />
+
+    <button type="submit">Update</button>
+</form>
+
+<script>
+    function confirmUpdate() {
+        return confirm("Do you want to save changes?");
+    }
+</script>
